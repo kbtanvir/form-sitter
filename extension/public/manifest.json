@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Form Sitter",
+  "version": "0.1.0",
+  "description": "Proposes values for the form in front of you. Fills only what you approve. Never submits.",
+  "action": { "default_title": "Form Sitter", "default_icon": "icon.svg" },
+  "sidebar_action": { "default_panel": "sidebar.html", "default_title": "Form Sitter", "default_icon": "icon.svg", "open_at_install": false },
+  "background": { "scripts": ["background.js"] },
+  "icons": { "128": "icon.svg" },
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "browser_specific_settings": { "gecko": { "id": "form-sitter@example.local", "strict_min_version": "140.0", "data_collection_permissions": { "required": ["websiteContent", "personallyIdentifyingInfo"] } } }
+}

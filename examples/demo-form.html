@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Demo application form (local)</title>
+<style>body{background:#f4f4f7;color:#1c1d22;font:15px system-ui;margin:0;padding:24px 40px}form{max-width:560px}label{display:block;margin:10px 0 0;font-weight:600}
+input,textarea,select{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:8px;border:1px solid #bbbcc6;border-radius:8px;font:inherit;font-weight:400}
+input[type=checkbox]{display:inline;width:auto;margin-right:8px}button{margin-top:16px;padding:10px 24px;border:0;border-radius:20px;background:#3b2f6b;color:#fff;font:inherit}.note{color:#8a5a00}</style>
+<p class="note">Local demo page. Nothing leaves this machine.</p>
+<h1>Contributor application</h1>
+<form id="form">
+  <label>First name <input name="first"></label>
+  <label>Last name <input name="last"></label>
+  <label>Email <input type="email" name="email"></label>
+  <label>City <input name="city"></label>
+  <label>Country <select name="country"><option value="">Choose…</option><option>Canada</option><option>Japan</option><option>Kenya</option></select></label>
+  <label>Years of experience <input type="number" name="years"></label>
+  <label>About you <textarea name="about" rows="4" maxlength="400"></textarea></label>
+  <label>Password <input type="password" name="password"></label>
+  <label><input type="checkbox" name="terms">I accept the terms</label>
+  <button>Submit application</button>
+</form>
+<script>
+window.log = { submitted: 0 };
+document.getElementById("form").addEventListener("submit", (e) => { e.preventDefault(); log.submitted++; });
+</script>
